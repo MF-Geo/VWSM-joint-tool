@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below, together with the paper that describes it."
 type: software
 title: "VWSM joint wave prediction and inversion tool: a stand-alone program for identifying rock joints from reflected stress waves"
-version: "2.7.3"
+version: "2.7.3-en"
 license: MIT
 authors:
   - family-names: Li
@@ -23,5 +23,4 @@ keywords:
   - virtual wave source method
   - inversion
   - physics-refined deep learning
-# Add once the repository exists:
-# repository-code: "https://github.com/ACCOUNT/REPOSITORY"
+repository-code: "https://github.com/MF-Geo/VWSM-joint-tool"
