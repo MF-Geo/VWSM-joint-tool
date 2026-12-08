@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the paper that describes it."
+type: software
+title: "VWSM joint wave prediction and inversion tool: a stand-alone program for identifying rock joints from reflected stress waves"
+version: "2.7.3"
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Zhihang
+    affiliation: "China University of Geosciences (Beijing); Monash University"
+  - family-names: Tang
+    given-names: Yaolan
+    affiliation: "The University of Sydney"
+  - family-names: Li
+    given-names: Jianchun
+    affiliation: "Southeast University"
+  - family-names: Zhao
+    given-names: Jian
+    affiliation: "Monash University"
+keywords:
+  - rock joints
+  - stress waves
+  - virtual wave source method
+  - inversion
+  - physics-refined deep learning
+# Add once the repository exists:
+# repository-code: "https://github.com/ACCOUNT/REPOSITORY"
